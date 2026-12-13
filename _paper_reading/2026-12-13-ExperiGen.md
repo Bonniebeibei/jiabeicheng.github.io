@@ -9,7 +9,7 @@ permalink: /paper_reading/experigen
 
 How much can four words reveal about a politician’s views? In a collection of speeches delivered in the US Congress, the phrase ‘I ask unanimous consent’ was significantly associated with Republican speakers. Yet when Democrats controlled Congress, the same words were more likely to be spoken by a Democrat.
 
-In a [preprint on arXiv](https://arxiv.org/abs/2602.07983v1), Jishu Sengupta and colleagues describe how two artificial-intelligence (AI) agents came to look for this reversal. Having spotted the association with Republicans, the agents pursued a hunch that the phrase might signal who was managing the business of the chamber. Some 95% of the speeches analysed came from sessions in which Republicans held the majority. Once the agents accounted for majority status, the apparent link to party affiliation all but disappeared.
+In [work selected for a NeurIPS 2026 Spotlight](https://neurips.cc/virtual/2026/loc/sydney/poster/149912), Jishu Sengupta and colleagues describe how two artificial-intelligence (AI) agents came to look for this reversal. Having spotted the association with Republicans, the agents pursued a hunch that the phrase might signal who was managing the business of the chamber. Some 95% of the speeches analysed came from sessions in which Republicans held the majority. Once the agents accounted for majority status, the apparent link to party affiliation all but disappeared.
 
 The original finding could easily have survived a conventional check. Splitting the speeches at random into two sets, one to discover the association and another to test it, would tend to preserve the political imbalance in both. What impressed me was that the agents had identified the circumstances in which the two explanations made opposite predictions.
 
@@ -53,5 +53,5 @@ Most of ExperiGen’s findings remain observational. Even so, the congressional 
 
 The website experiment suggests a way to test the larger claim in the paper’s title, that ExperiGen accelerates research. This time, I would randomise access to the tool among research teams tackling comparable questions on equal budgets. I would measure how long it takes each team to reach a finding that another group can reproduce. One way an AI system might shorten that time is by showing a researcher, early on, which promising idea to abandon.
 
-*J. Sengupta et al.* [Accelerating Social Science Research via Agentic Hypothesization and Experimentation](https://arxiv.org/abs/2602.07983v1). Preprint at arXiv (2026).
+*J. Sengupta et al.* [Accelerating Social Science Research via Agentic Hypothesization and Experimentation](https://arxiv.org/abs/2602.07983v1). Expanded version selected for a [NeurIPS 2026 Spotlight](https://neurips.cc/media/neurips-2026/Slides/149912.pdf).
 {: .small}
