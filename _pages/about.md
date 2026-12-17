@@ -34,6 +34,10 @@ My research focuses on:
   **Jiabei Cheng**, Jiachen Li, Kaiyuan Yang, Hongbin Shen, Ye Yuan<br>
   *BIBM 2024*. [[Paper](https://ieeexplore.ieee.org/abstract/document/10822153/)] [[Code](https://github.com/Bonniebeibei/GenoHoption)]
 
+* **GeoPert: Perturbation Prediction as Geometry-Constrained Distribution Modeling**<br>
+  Cheng Wang, Weixi Luo, Hui Cheng, Yunhao Qiao, **Jiabei Cheng**, Feixu Chen, Haiwen You, Qiuyu Lian, Hongyi Xin<br>
+  *ICLR 2027*. \[[Paper](https://openreview.net/forum?id=tnkjdjwyGt)\]
+
 * **stFormer integrates spatial ligand signaling into a foundation model for spatial transcriptomics**<br>
   Shenghao Cao, Kaiyuan Yang, **Jiabei Cheng**, Jiachen Li, Hong-Bin Shen, Xiaoyong Pan, Ye Yuan<br>
   *Cell Reports Methods 2026*. [[Paper](https://www.cell.com/cell-reports-methods/fulltext/S2667-2375(26)00313-9)]
