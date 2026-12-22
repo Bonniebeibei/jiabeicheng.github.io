@@ -1,0 +1,7 @@
+{% assign summary = include.item.excerpt | markdownify | strip_html | normalize_whitespace | truncate: 200 %}
+<article class="reading-card">
+  {% if include.item.date %}<time class="reading-card__date" datetime="{{ include.item.date | date_to_xmlschema }}">{{ include.item.date | date: "%b %-d, %Y" }}</time>{% endif %}
+  <h3 class="reading-card__title"><a href="{{ include.item.url | relative_url }}">{{ include.item.title | escape }}</a></h3>
+  {% if summary != "" %}<p class="reading-card__summary">{{ summary | escape_once }}</p>{% endif %}
+  <a class="reading-card__more" href="{{ include.item.url | relative_url }}" aria-label="Read {{ include.item.title | escape }}">Read more &rarr;</a>
+</article>

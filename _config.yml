@@ -236,6 +236,9 @@ collections:
   paper_reading:
     output: true
     permalink: /:collection/:path/
+  carbon_views:
+    output: true
+    permalink: /carbon-based-views/:path/
 
 
 # These settings control how pages and collections are included in the site
@@ -301,6 +304,14 @@ defaults:
       layout: single
       author_profile: true
 
+
+  # Carbon-Based Views
+  - scope:
+      path: ""
+      type: carbon_views
+    values:
+      layout: single
+      author_profile: true
 
 # Sass/SCSS
 sass:
