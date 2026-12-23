@@ -2,7 +2,7 @@
 title: "How do AI agents model context-dependent cellular dynamics?"
 date: 2026-12-23
 permalink: /carbon_views/cellcompass/
-excerpt: "How AI agents model context-dependent cellular dynamics."
+excerpt: "Many dynamic modelling approach have been developed to help researchers explore how cells change their state in living systems. However, no single modelling approach work equally well across all biological contexts. Recently , a new preprint proposes CellCompass, which leverages an AI agent to automatically design dynamical formulations tailored different biology contexts."
 ---
 
 **Paper:** Zhang et al., “Building virtual cell dynamics that evolve with biological measurements” (bioRxiv preprint). DOI: [10.64898/2026.10.23.761350](https://doi.org/10.64898/2026.10.23.761350)
