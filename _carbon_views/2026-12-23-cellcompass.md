@@ -9,7 +9,7 @@ excerpt: "How AI agents model context-dependent cellular dynamics."
 
 Many dynamic modelling approach have been developed to help researchers explore how cells change their state in living systems. However, no single modelling approach work equally well across all biological contexts. Recently , a new preprint proposes CellCompass, which leverages an AI agent to automatically design dynamical formulations tailored different biology contexts.
 
-![CellCompass workflow for modelling virtual-cell dynamics](/images/cellcompass-figure1.jpg)
+![CellCompass workflow for modelling virtual-cell dynamics]({{ site.baseurl }}/images/cellcompass-figure1.jpg)
 
 *Figure 1. CellCompass maps biological questions and single-cell measurements to co-evolving virtual-cell dynamics. Source: Zhang et al., [bioRxiv](https://doi.org/10.64898/2026.10.23.761350).*
 
