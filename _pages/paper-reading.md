@@ -8,10 +8,22 @@ reading_page: true
 
 {% include reading-styles.html %}
 <nav class="reading-nav" aria-label="Reading note categories">
+  <a href="#carbon-based-views">Carbon-Based Views</a>
   <a href="#autoresearch">AutoResearch</a>
   <a href="#ai4bio">AI4Bio</a>
-  <a href="#carbon-based-views">Carbon-Based Views</a>
 </nav>
+<section class="reading-section" id="carbon-based-views">
+  <h2>Carbon-Based Views</h2>
+  <p class="reading-section__description">News&amp;views written by a carbon-based life form</p>
+  {% assign essays = site.carbon_views | sort: "date" | reverse %}
+  {% if essays.size > 0 %}
+  <div class="reading-grid">
+  {% for item in essays %}{% include reading-card.html item=item %}{% endfor %}
+  </div>
+  {% else %}
+  <p class="reading-empty">No essays yet.</p>
+  {% endif %}
+</section>
 <section class="reading-section" id="autoresearch">
   <h2>AutoResearch</h2>
   <p class="reading-section__description">MLLMs and AI Agents for streamlining labor-intensive research workflows.</p>
@@ -27,16 +39,4 @@ reading_page: true
   {% assign notes = site.paper_reading | where: "category", "ai4bio" | reverse %}
   {% for item in notes %}{% include reading-card.html item=item %}{% endfor %}
   </div>
-</section>
-<section class="reading-section" id="carbon-based-views">
-  <h2>Carbon-Based Views</h2>
-  <p class="reading-section__description">Scientific commentary by a carbon-based life form.</p>
-  {% assign essays = site.carbon_views | sort: "date" | reverse %}
-  {% if essays.size > 0 %}
-  <div class="reading-grid">
-  {% for item in essays %}{% include reading-card.html item=item %}{% endfor %}
-  </div>
-  {% else %}
-  <p class="reading-empty">No essays yet.</p>
-  {% endif %}
 </section>
