@@ -10,7 +10,7 @@ needed to study regulatory variants. AlphaGenome 2 connects these resources with
 sequence-based predictions, expanding the biological questions that can be addressed using
 existing data.
 
-![AlphaGenome 2 overview](/images/alphagenome-2-figure1.png)
+![AlphaGenome 2 overview]({{ site.baseurl }}/images/alphagenome-2-figure1.png)
 
 *Figure: AlphaGenome 2 inputs, architecture, predictions and capabilities. Source: [Gayoso et al., Figure 1](https://doi.org/10.64898/2026.11.11.765857), CC BY-NC 4.0.*
 
