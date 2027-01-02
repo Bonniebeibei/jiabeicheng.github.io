@@ -7,6 +7,10 @@ excerpt: "Paladin predicts spatially aligned molecular profiles from H&E slides,
 
 Paper: Wenhui Lei et al., [*An AI framework for virtual spatial multi-omics and population-scale cancer discovery*](https://arxiv.org/html/2612.47331v1), arXiv (2026).
 
+[![Overview of Paladin's training data, virtual spatial multi-omics prediction, and clinical applications](../../images/seeing-beyond-h-and-e-figure1.png)](../../images/seeing-beyond-h-and-e-figure1.png)
+
+*Figure 1. Overview of Paladin's training data, prediction framework, and clinical applications. Reproduced without modification from [Lei et al. (2026), Figure 1](https://arxiv.org/html/2612.47331v1), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).*
+
 Even among patients with the same type and stage of cancer, survival and treatment responses can vary considerably. Identifying reliable prognostic and predictive biomarkers is therefore critical. Recent advances in spatial omics have provided unprecedented opportunities to identify such biomarkers. However, their validation across large patient cohorts and diverse clinical settings is hampered by the high cost of spatial profiling.
 
 By contrast, haematoxylin and eosin (H&E)-stained slides are routinely collected during cancer diagnosis and are widely available in clinical archives. Predicting molecular profiles from these slides *in silico* could therefore reduce the cost of molecular profiling and accelerate biomarker discovery.
